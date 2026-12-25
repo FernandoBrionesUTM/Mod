@@ -1,0 +1,9 @@
+{
+  "itemGroup.sebusca": "Se Busca",
+  "block.sebusca.tablon": "Tablón de Se Busca",
+  "block.sebusca.tienda": "Almacén",
+  "item.sebusca.moneda": "Moneda ($1)",
+  "item.sebusca.billete": "Billete ($10)",
+  "item.sebusca.forajido_spawn_egg": "Huevo de forajido",
+  "entity.sebusca.forajido": "Forajido"
+}

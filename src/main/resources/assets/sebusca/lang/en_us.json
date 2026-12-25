@@ -1,0 +1,9 @@
+{
+  "itemGroup.sebusca": "Se Busca",
+  "block.sebusca.tablon": "Bounty Board",
+  "block.sebusca.tienda": "General Store",
+  "item.sebusca.moneda": "Coin ($1)",
+  "item.sebusca.billete": "Bill ($10)",
+  "item.sebusca.forajido_spawn_egg": "Outlaw Spawn Egg",
+  "entity.sebusca.forajido": "Outlaw"
+}
