@@ -68,5 +68,5 @@ public class Tienda implements Merchant {
     @Override public void overrideXp(int xp) {}
     @Override public boolean showProgressBar() { return false; }
     @Override public SoundEvent getNotifyTradeSound() { return SoundEvents.VILLAGER_YES; }
-    @Override public boolean isClientSide() { return false; }
+    public boolean isClientSide() { return false; }
 }
